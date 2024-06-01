@@ -13,7 +13,7 @@ MongoDB, uitgebracht in 2009, is een databasesysteem dat regelmatig wordt bijgew
   * MongoDB Atlas: Dit is een multi-cloud databaseservice waarmee eenvoudig MongoDB-databases kunnen worden gemaakt, beheerd en geïmplementeerd.
   * MongoDB Realm: Dit platform biedt ontwikkelaars de mogelijkheid om snel verschillende toepassingen te bouwen die naadloos zijn geïntegreerd met MongoDB dit zorgt ervoor dat je complexere taken kunt uitvoeren. 
 
-### Opstellen van MongoDB
+# Opstellen van MongoDB
 Hier staan alle stappen stap voor stap uitgelegd om een MongoDB op te stellen.
 ### Stap 1:
 bij de eerste stap gaan we even controleren of we al een MongoDB image hebben dit doen we door het uit te voeren van het volgende commando:
