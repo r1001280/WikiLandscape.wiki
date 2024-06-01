@@ -1,3 +1,13 @@
 # wat is CMS
 CMS (Content Management Systeem) is een softwaretoepassing waarmee gebruikers digitale inhoud kunnen maken, bewerken, beheren en publiceren vaak zonder uitgebreide technische kennis of vaardigheden te vereisen. 
 ### Functies van een CMS
+* Content Creatie: CMS'en bieden gebruikers tools om verschillende soorten inhoud te maken, zoals tekst, afbeeldingen, video's, enzovoort.
+* Content Bewerking: Gebruikers kunnen bestaande inhoud bewerken en aanpassen binnen het CMS-platform. Dit kan het bijwerken van tekst, het vervangen van afbeeldingen, het toevoegen van nieuwe pagina's, enzovoort omvatten.
+* Content Publicatie: Zodra inhoud is gemaakt en bewerkt, kan het CMS worden gebruikt om het te publiceren op een website, blog, of een ander digitaal platform.
+* Themabeheer en Aanpassing: CMS'en bieden vaak flexibiliteit voor het aanpassen van het uiterlijk en de functionaliteit van een website via thema's, sjablonen en plug-ins
+### bekende CMS voorbeelden 
+* Wordpress: WordPress is een van de meest populaire en veelgebruikte content management systemen (CMS) ter wereld. Het werd oorspronkelijk gelanceerd in 2003 door Matt Mullenweg en Mike Little als een platform voor het bloggen, maar is sindsdien geëvolueerd tot een veelzijdig CMS dat wordt gebruikt voor het bouwen van allerlei soorten websites.
+* Drupal: Drupal onderscheidt zich als een robuust en flexibel CMS, populair bij grote bedrijven, overheidsinstellingen en non-profitorganisaties. Het werd in 2001 gelanceerd door Dries Buytaert en biedt krachtige mogelijkheden voor het bouwen van complexe websites.
+* Joomla: Joomla is een flexibel en veelzijdig CMS, gelanceerd in 2005. Het is geschikt voor een breed scala aan websites, van eenvoudige blogs tot uitgebreide bedrijfsportalen.
+* Magento: Magento is een krachtig en veelzijdig e-commerce platform dat bekend staat om zijn robuustheid en uitgebreide functionaliteiten. Het werd oorspronkelijk gelanceerd in 2008 en is sindsdien een van de meest populaire keuzes geworden voor het bouwen van online winkels.
+* Wix: Wix is een populaire website builder die bekend staat om zijn gebruiksvriendelijkheid en flexibiliteit. Het werd opgericht in 2006 en is sindsdien uitgegroeid tot een van de meest gebruikte platforms voor het maken van websites zonder dat technische kennis vereist is
