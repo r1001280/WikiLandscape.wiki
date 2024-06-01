@@ -41,4 +41,12 @@ Zoals je kan zien zou er nu een mongo image in de lijst moeten staan.
 ### Stap 4:
 In deze stap gaan we onze container aan maken met behulp van de mongo image. Dit gaan we doen door het uitvoeren van het volgende commando:
 * docker create mongo
-
+![stap 4 mongodb](https://github.com/r1001280/WikiLandscape/assets/163847706/6a8887db-43ab-4de7-8a99-a40fab693878)
+We zien dat de container word aangemaakt. Maar dit is een container die niet word uitgevoerd dus gaan we het volgende doen.
+Als we het volgende commando uitvoeren 
+* docker run --name mongoDB -d -p 27023:27017 mongo
+![stap 4 mongodb deel 2](https://github.com/r1001280/WikiLandscape/assets/163847706/b03d1552-4d29-4e05-b1cb-d2300b454343)
+Wat we hier nu eigenkijk gedaan hebben is een nieuwe container aangemaakt maar deze container wordt wel uitgevoerd. Dit kunnen we cecken dooer het uitvoeren van het volgende commando:
+* docker ps
+![stap 4 mongodb deel 3](https://github.com/r1001280/WikiLandscape/assets/163847706/12d3dbfe-6b97-4064-ab0e-0d7e76e60672)
+Zoals we kunnen zien is de container aangemaakt en word deze uitgevoerd.
