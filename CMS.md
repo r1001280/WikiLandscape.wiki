@@ -11,3 +11,5 @@ CMS (Content Management Systeem) is een softwaretoepassing waarmee gebruikers di
 * **Joomla**: is een flexibel en veelzijdig CMS, gelanceerd in 2005. Het is geschikt voor een breed scala aan websites, van eenvoudige blogs tot uitgebreide bedrijfsportalen.
 * **Magento**: is een krachtig en veelzijdig e-commerce platform dat bekend staat om zijn robuustheid en uitgebreide functionaliteiten. Het werd oorspronkelijk gelanceerd in 2008 en is sindsdien een van de meest populaire keuzes geworden voor het bouwen van online winkels.
 * **Wix**: is een populaire website builder die bekend staat om zijn gebruiksvriendelijkheid en flexibiliteit. Het werd opgericht in 2006 en is sindsdien uitgegroeid tot een van de meest gebruikte platforms voor het maken van websites zonder dat technische kennis vereist is
+
+Elk platform heeft zijn eigen sterke punten en is geschikt voor verschillende soorten projecten, afhankelijk van de behoeften van de gebruiker.
