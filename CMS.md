@@ -13,4 +13,11 @@ CMS (Content Management Systeem) is een softwaretoepassing waarmee gebruikers di
 * **Wix**: is een populaire website builder die bekend staat om zijn gebruiksvriendelijkheid en flexibiliteit. Het werd opgericht in 2006 en is sindsdien uitgegroeid tot een van de meest gebruikte platforms voor het maken van websites zonder dat technische kennis vereist is
 
 Elk platform heeft zijn eigen sterke punten en is geschikt voor verschillende soorten projecten, afhankelijk van de behoeften van de gebruiker.
-# Het instellen van de CMS Wordpress
+# Instellen van een CMS
+Hier ga ik hullie stap voor stap tonen hoe dat je de CMS **Wordpress** kan opstellen om te gebruiken via docker.
+### Stap 1
+In de eerste stap gaan we via de applicatie **Visual Studio Code** de nodige code maken in een docker-composse.yml file.Als je geen visual studio hebt kan je deze downloaden via deze link: 
+* https://code.visualstudio.com/
+Eens dat je de applicatie hebt gedownload kunnen we aan de slag gaan. Open je Visual studio code en maak je een folder aan met de naam: **Wordpress**
+ 
+In deze folder maak je vervolgens een nieuwe file aan met de naam: **docker-compose.yml**
