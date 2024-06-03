@@ -13,3 +13,4 @@ CMS (Content Management Systeem) is een softwaretoepassing waarmee gebruikers di
 * **Wix**: is een populaire website builder die bekend staat om zijn gebruiksvriendelijkheid en flexibiliteit. Het werd opgericht in 2006 en is sindsdien uitgegroeid tot een van de meest gebruikte platforms voor het maken van websites zonder dat technische kennis vereist is
 
 Elk platform heeft zijn eigen sterke punten en is geschikt voor verschillende soorten projecten, afhankelijk van de behoeften van de gebruiker.
+# Het instellen van de CMS Wordpress
