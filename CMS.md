@@ -19,5 +19,14 @@ Hier ga ik hullie stap voor stap tonen hoe dat je de CMS **Wordpress** kan opste
 In de eerste stap gaan we via de applicatie **Visual Studio Code** de nodige code maken in een docker-composse.yml file.Als je geen visual studio hebt kan je deze downloaden via deze link: 
 * https://code.visualstudio.com/
 Eens dat je de applicatie hebt gedownload kunnen we aan de slag gaan. Open je Visual studio code en maak je een folder aan met de naam: **Wordpress**
- 
+
 In deze folder maak je vervolgens een nieuwe file aan met de naam: **docker-compose.yml**
+
+Als je dit gedaan hebt zie je het volgende resultaat zoals vertoond op de onderstaande foto.
+![Wordpress stap 1 ](https://github.com/r1001280/WikiLandscape/assets/163847706/2f56f8b1-6d9c-4f42-8af1-f7d79aa95598)
+### Stap 2
+In deze stap gaan we de code instellen voor het opstellen van de database en container van onze Wordpress. Gebruik hiervoor de volgende meegegeven code.
+![Wordpress stap 2](https://github.com/r1001280/WikiLandscape/assets/163847706/2e7c7278-0672-49ce-b461-e9159f500044)
+![Wordpress stap 2 2](https://github.com/r1001280/WikiLandscape/assets/163847706/1391bddf-d50b-4ebb-bdad-e9671776c2fa)
+
+
