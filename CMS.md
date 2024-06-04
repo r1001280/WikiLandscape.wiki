@@ -14,7 +14,7 @@ CMS (Content Management Systeem) is een softwaretoepassing waarmee gebruikers di
 
 Elk platform heeft zijn eigen sterke punten en is geschikt voor verschillende soorten projecten, afhankelijk van de behoeften van de gebruiker.
 # Instellen van een CMS
-Hier ga ik hullie stap voor stap tonen hoe dat je de CMS **Wordpress** kan opstellen om te gebruiken via docker.
+Hier ga ik jullie stap voor stap tonen hoe dat je de CMS **Wordpress** kan opstellen om te gebruiken via docker.
 ### Stap 1
 In de eerste stap gaan we via de applicatie **Visual Studio Code** de nodige code maken in een docker-composse.yml file.Als je geen visual studio hebt kan je deze downloaden via deze link: 
 * https://code.visualstudio.com/
