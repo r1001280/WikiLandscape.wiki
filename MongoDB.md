@@ -22,7 +22,35 @@ Stap 1
 ![mongo vsc file](https://github.com/r1001280/WikiLandscape/assets/163847706/e222d6aa-a865-438f-9a51-6022b8340416)
 ### Stap 2
 In de volgende stap geef ik jullie de code mee dat jullie in deze file gaan moeten schrijven. ik ga jullie ook een stukje uitleg geven over wat alle delen van de code precies in moet houden en of wat ze moeten doen.
+
 ![stap 2 mongodb volledige code](https://github.com/r1001280/WikiLandscape/assets/163847706/7d32c2ba-2c79-4d7a-b72e-12f6098c16ca)
+### Version
+![mongo version](https://github.com/r1001280/WikiLandscape/assets/163847706/b7e79f59-b277-4491-99c4-2d5d88da5d4f)
+
+* Dit geeft de versie van de Docker Compose file aan. Versie 3.8 is een gangbare versie die veel features ondersteunt.
+### services
+![mongo services](https://github.com/r1001280/WikiLandscape/assets/163847706/5702b2ea-7e60-4b0a-8324-cc187cc38307)
+
+* Dit gedeelte definieert de verschillende services die worden uitgevoerd als containers.
+### MongoDB Service (mongo)
+![mongo mongo](https://github.com/r1001280/WikiLandscape/assets/163847706/557fcae2-384b-47a5-abc5-cc4757ed9f82)
+
+* image: De `mongo:latest` image wordt gebruikt voor de MongoDB database.
+* ports: De containerpoort 27017 wordt naar hostpoort 27018 gemapt.
+* volumes: `my-data` wordt gemount op `/var/lib/mongodb/data` om de databasegegevens persistent te maken.
+### Mongo Express Service (mongo-express)
+![mongo express](https://github.com/r1001280/WikiLandscape/assets/163847706/1f87e47e-ff42-4ff0-a68a-ba9ab3c47ebc)
+
+* image: De `mongo-express:latest` image wordt gebruikt voor Mongo Express.
+* ports: De containerpoort 8081 wordt naar hostpoort 8082 gemapt.
+* environment: Omgevingsvariabelen om Mongo Express te configureren:
+  * `ME_CONFIG_BASICAUTH_USERNAME`: gebruikersnaam voor basisverificatie.
+  * `ME_CONFIG_BASICAUTH_PASSWORD`: wachtwoord voor basisverificatie.
+### Volumes
+![mongo volume](https://github.com/r1001280/WikiLandscape/assets/163847706/70501e85-c132-4080-a297-e84ae13d9cef)
+
+* Dit definieert het volume `my-data` dat wordt gebruikt voor opslag van de MongoDB databasegegevens.
+### Stap 3
 
 
 
