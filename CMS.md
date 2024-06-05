@@ -13,6 +13,8 @@ CMS (Content Management Systeem) is een softwaretoepassing waarmee gebruikers di
 * **Wix**: is een populaire website builder die bekend staat om zijn gebruiksvriendelijkheid en flexibiliteit. Het werd opgericht in 2006 en is sindsdien uitgegroeid tot een van de meest gebruikte platforms voor het maken van websites zonder dat technische kennis vereist is
 
 Elk platform heeft zijn eigen sterke punten en is geschikt voor verschillende soorten projecten, afhankelijk van de behoeften van de gebruiker.
+
+Ik heb wordpress gekozen voor mijn CMS omdat dit een zeer gemakkelijke tool is om te gebruiken waar je ook niet veel van programming moet kennen om een mooie simpele pagina te maken. je kan er themas op kiezen die je layout van de site al voor je maken wat tijd besparend is.
 # Instellen van een CMS
 Hier ga ik jullie stap voor stap tonen hoe dat je de CMS **Wordpress** kan opstellen om te gebruiken via docker.
 ### Stap 1
@@ -105,5 +107,8 @@ Als je al je gegevens hebt in gevuld kan je nu op de install wordpress knop druk
 ![log in wordpress](https://github.com/r1001280/WikiLandscape/assets/163847706/26538fb8-7824-4e98-ba21-7a8cf4da3d30)
 
 Druk op log in en vul je gegevens in de je hebt gebruikt druk dan nog is op log in en KLAAR!!.Je kan nu begingen met het maken van jouw website met de hulp van docker en wordpress. 
-
+## Mijn Gemaakte CV site
+![cv pagina 1](https://github.com/r1001280/WikiLandscape/assets/163847706/dfcc7df9-1b25-46fd-9eed-d7afbceca70d)
+![cv pagina 2](https://github.com/r1001280/WikiLandscape/assets/163847706/1447a0ef-6f20-4992-b596-ae108927e20e)
+![cv pagina 3](https://github.com/r1001280/WikiLandscape/assets/163847706/854f319e-925a-4eb8-92d7-f815fc4bbaaa)
 
