@@ -51,6 +51,12 @@ In de volgende stap geef ik jullie de code mee dat jullie in deze file gaan moet
 
 * Dit definieert het volume `my-data` dat wordt gebruikt voor opslag van de MongoDB databasegegevens.
 ### Stap 3
+Eens dat we alle code hebben kunnen we onze container eindelijk maken. Dit doen we door de terminal te openen op Visual studio code. Dit doe je door boven aan op terminal te klikken en dan new terminal.
+![terminal openen](https://github.com/r1001280/WikiLandscape/assets/163847706/adf91093-a20f-47da-a913-bb1fc086732e)
+![terminal foto](https://github.com/r1001280/WikiLandscape/assets/163847706/cd2e92d9-5587-466b-8388-e4027b0ed327)
+
+
+
 
 
 
