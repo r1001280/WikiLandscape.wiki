@@ -55,6 +55,36 @@ Eens dat we alle code hebben kunnen we onze container eindelijk maken. Dit doen 
 ![terminal openen](https://github.com/r1001280/WikiLandscape/assets/163847706/adf91093-a20f-47da-a913-bb1fc086732e)
 ![terminal foto](https://github.com/r1001280/WikiLandscape/assets/163847706/cd2e92d9-5587-466b-8388-e4027b0ed327)
 
+Eens in de terminal voor je het commando `docker-compose up -d` uit dit zou de container moeten maken.
+![mongo composed](https://github.com/r1001280/WikiLandscape/assets/163847706/441c81af-5ae3-44cc-af08-3e06e90d23e8)
+
+Als je nu de docker desktop applicatie opent kan je zien dat er een nieuwe container is aangemaakt die kan uitgevoerd worden. De naam van deze caonteiner is mongodb.
+
+om jouw database te openen klik je op de pijl naast jouw container om hem pen te vouwen. en dan klik je op poort van de onderstaande mongo-express-1.
+![docker mongo conteiner](https://github.com/r1001280/WikiLandscape/assets/163847706/3916282d-352c-46f9-8c83-8f0cc6faaa71)
+![Schermafbeelding 2024-06-05 140450](https://github.com/r1001280/WikiLandscape/assets/163847706/d8c2cf59-e0ca-4a8e-a860-d3934a2ba9c3)
+
+Dit brengt je naar je browser waar je gevraagd word een username en password in te geven deze hebben we ingesteld in onze code. Als je deze hebt aangepast gaat deze anders zijn voor jouw. Maar als je de code volledig mee over genomen hebt gaan jouw gegevens het volgende zijn.
+* Username: username
+* Password: password
+
+Dit logt je in in jouw mongodb omgeving nu kan je eindelijk aan de slag gaan met jouw database gefeliciteerd!
+
+## beheren van een mongodb 
+### aanmaak db
+om een database te maken moet je een naam meegeven voor je database en op de blauwe knop create database klikken. Zoals getoond wordt op de foto.
+
+![create db](https://github.com/r1001280/WikiLandscape/assets/163847706/d4487a46-8ceb-457a-8a39-a63759b58b10)
+
+### aanpasen database
+voor het bekijken van je files en of files toetevoegen moet je bij jouw dtabase op de grote groene knop view drukken zoals in de foto getoond word.
+![view db](https://github.com/r1001280/WikiLandscape/assets/163847706/cf8345d4-c08f-433c-ab7a-8eb00279dbb3)
+### file toevoegen aan je database
+Dit doe je door op de groene knop new document te klikken.
+
+![new document](https://github.com/r1001280/WikiLandscape/assets/163847706/f4e406d5-2918-48e1-b19a-a5276f06a756)
+![new document 2](https://github.com/r1001280/WikiLandscape/assets/163847706/5d9e5f27-f29f-4bb9-8410-96c03cb9d617)
+
 
 
 
