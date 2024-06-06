@@ -26,6 +26,8 @@ mate van isolatie, wat betekent dat elke container onafhankelijk van de andere d
  Containers zijn ideaal voor geautomatiseerd testen en continue integratiepijplijnen, omdat ze een betrouwbare en reproduceerbare omgeving bieden voor het uitvoeren van tests.
 ***
 Dit toont aan dat Docker een cruciaal hulpmiddel is geworden bij het ontwerpen en moderniseren van applicaties.
+# Installatie-instructies
+
 
 
 
