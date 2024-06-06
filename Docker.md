@@ -67,6 +67,7 @@ hier is een voorbeeld van een dockerfile met uitleg wat alles doet of betekent.
 Docker Compose is een tool die wordt gebruikt om het proces van het definiëren, uitvoeren en beheren van multi-container Docker-applicaties te vereenvoudigen.
 ### Voorbeeld docker-compose
 ![stap 2 mongodb volledige code](https://github.com/r1001280/WikiLandscape/assets/163847706/55b4463f-d9d2-485c-a640-9cc68349580a)
+
 Meer uitleg over wat de inhoud van deze file betekent kan je terug vinden in de CMS en mongoDB pagina. Dit voorbeeld is van de mongoDB pagina voor als je er meer uitleg over wilt weten kan je daar alvast een kijkje gaan nemen.
 
 
