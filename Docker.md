@@ -21,12 +21,55 @@ mate van isolatie, wat betekent dat elke container onafhankelijk van de andere d
 * Microservices:
  Docker is zeer geschikt voor microservices, waarbij applicaties worden opgesplitst in kleinere, onafhankelijke services die onafhankelijk kunnen worden ontwikkeld, geïmplementeerd en geschaald.
 * Ontwikkelomgevingen:
- Docker kan gebruikt om consistente ontwikkelomgevingen te creëren die de productie nabootsen, waardoor het probleem van "het werkt op de gebruikte machine" wordt verminderd.
+ Docker kan gebruikt om consistente ontwikkelomgevingen te creëren die de productie nabootsen, waardoor het probleem van "het werkt op de gebruikte machine" wordt verminderd.*
 * Testen en Automatisering:
  Containers zijn ideaal voor geautomatiseerd testen en continue integratiepijplijnen, omdat ze een betrouwbare en reproduceerbare omgeving bieden voor het uitvoeren van tests.
 ***
 Dit toont aan dat Docker een cruciaal hulpmiddel is geworden bij het ontwerpen en moderniseren van applicaties.
 # Installatie-instructies
+* Om docker te instaleren gaan we naar de officiële website van docker (https://www.docker.com/products/docker-desktop/)
+* Afhankelijk van jouw besturings systeem ga je een andere versie van docker moeten installeren:
+  * Windows: Download voor windows
+  * Linux: Download voor Linux
+  * macOS: Downlood voor macOS
+* Wanneer je installatie bestand gedownload is open je deze en volg je de instructies die meegegeven worden.
+* je docker is nu geïnstalleerd en klaar voor gebruik.
+### Basiscommando's
+Hier ga ik jullie een paar van de basis commando's tonen en een beetje meer info over wat ze precies moeten doen of betekenen.
+### Docker run
+* voorbeeld: `docker run -d -p 80:80 hallo`
+* Dit commando wordt gebruikt om een container te starten op basis van een Docker-image.
+### Docker build
+* voorbeeld: `docker build -t mijn-image:latest .`
+* Dit commando wordt gebruikt om een Docker-image te bouwen vanuit een Dockerfile.
+### Docker ps
+* voorbeeld: `docker ps`
+* dit toont een lijst van alle containers die worden uitgevoerd
+### docker image
+* voorbeeld: `docker image`
+* dit commando toont een lijst van alle images die lokaal beschikbaar zijn met alle gegevens zoals wanneer deze zijn aangemaakt enzovoort.
+# Dockerfile
+### Wat is een dockerfile
+* Een dockerfile is een bestand die de stappen en instructies bevat om een docker-image op te bouwen.
+* Een dockerfile kan je meerdere keren gebruiken om deze image steeds te kunnen opbouwen.
+### voorbeeld dockerfile
+hier is een voorbeeld van een dockerfile met uitleg wat alles doet of betekent.
+
+![voorbeeld docker file](https://github.com/r1001280/WikiLandscape/assets/163847706/e16a701b-4ede-4418-b917-1a77c9a6e8eb)
+
+* `FROM`: Bepaalt de basisimage waar je image op gebouwd zal worden.
+* `WORKDIR`: Stelt de werkdirectory in waar de commando’s zullen worden uitgevoerd.
+* `COPY`: Kopieert bestanden van je lokale bestandssysteem naar de image.
+* `RUN`: Voert een commando uit in de image tijdens het bouwen. Dit kan bijvoorbeeld zijn om dependencies te installeren.
+* `CMD`: Geeft het commando aan dat moet worden uitgevoerd wanneer een container van de image wordt gestart.
+# Docker Compose
+### Wat is docker compose
+Docker Compose is een tool die wordt gebruikt om het proces van het definiëren, uitvoeren en beheren van multi-container Docker-applicaties te vereenvoudigen.
+### Voorbeeld docker-compose
+![stap 2 mongodb volledige code](https://github.com/r1001280/WikiLandscape/assets/163847706/55b4463f-d9d2-485c-a640-9cc68349580a)
+
+
+
 
 
 
