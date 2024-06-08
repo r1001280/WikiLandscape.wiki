@@ -30,3 +30,15 @@ dit gaat automatisch de nodige pathway maken en de naam van je bastand waar we d
 ![vroom1](https://github.com/r1001280/WikiLandscape/assets/163847706/82bb1146-2ad8-47e3-9678-3182bd9ef373)
 ![vroom2](https://github.com/r1001280/WikiLandscape/assets/163847706/94982eaa-c58c-4e48-9dbc-c6299ab0a851)
 
+Nn je github repository moet je in de setings bij **Secrets and variables** dan **Actions**  2 nieuwe repository secrets aan maken. Dit doe je door:
+* op new repository secret te klikken
+* geef deze secrets de naam DOCKER_USERNAME en DOCKER_PASSWORD
+* in deze secrets zet je jouw docker hub username en password.
+![secrets](https://github.com/r1001280/WikiLandscape/assets/163847706/24b7754c-56e2-42c0-be29-fa45bef818f0)
+
+voor dat je jouw code pusht en commit moet je eerst nog de volgende commandos uitvoeren.
+* `docker build -t jaysonvd/getting-started:latest .`
+* `docker run -p 3000:3000 jaysonvd/getting-started:latest`
+
+Als je nu je nu commit op github krijg je het volgende te zien
+
