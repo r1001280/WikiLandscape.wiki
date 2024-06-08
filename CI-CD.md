@@ -41,4 +41,9 @@ voor dat je jouw code pusht en commit moet je eerst nog de volgende commandos ui
 * `docker run -p 3000:3000 jaysonvd/getting-started:latest`
 
 Als je nu je nu commit op github krijg je het volgende te zien
+![commit landscape](https://github.com/r1001280/WikiLandscape/assets/163847706/112d6ca3-fef2-4046-8dd3-2f959c1e31e8)
+
+Normaal gezien als je alle stappen juist hebt gedaan heb je geen error. Als je nu een aan passing doet aan jouw code word deze nu automatisch gepusht naar jouw github.
+
+(Ik heb hier een error die ik niet opgelost krijg daarom dat ik het laatste deel niet kan tonen via fotos)
 
